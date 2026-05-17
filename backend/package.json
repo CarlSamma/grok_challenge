@@ -1,0 +1,38 @@
+{
+  "name": "@grok/backend",
+  "version": "0.1.0",
+  "description": "Backend API server",
+  "main": "dist/main.js",
+  "scripts": {
+    "dev": "nest start --watch",
+    "start": "node dist/main.js",
+    "build": "nest build",
+    "typeorm": "typeorm-ts-node-esm",
+    "migration:generate": "npm run typeorm -- migration:generate",
+    "migration:run": "npm run typeorm -- migration:run",
+    "migration:revert": "npm run typeorm -- migration:revert"
+  },
+  "dependencies": {
+    "@nestjs/common": "^10.2.10",
+    "@nestjs/config": "^3.1.1",
+    "@nestjs/core": "^10.2.10",
+    "@nestjs/jwt": "^11.0.1",
+    "@nestjs/passport": "^10.0.3",
+    "@nestjs/typeorm": "^9.0.1",
+    "@grok/shared": "*",
+    "pg": "^8.11.3",
+    "typeorm": "^0.3.17",
+    "passport": "^0.7.0",
+    "passport-jwt": "^4.0.1",
+    "reflect-metadata": "^0.1.13",
+    "rxjs": "^7.8.1",
+    "class-validator": "^0.14.0",
+    "class-transformer": "^0.5.1"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^10.2.1",
+    "@types/node": "^20.10.0",
+    "@types/passport-jwt": "^3.0.13",
+    "typescript": "^5.3.3"
+  }
+}
